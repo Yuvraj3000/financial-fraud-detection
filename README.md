@@ -31,8 +31,8 @@ Three relational tables containing synthetic financial transaction data:
 | Table | Rows | Key Columns |
 |-------|------|-------------|
 | `tr_clean` (Transactions) | 13.3M | transaction_id, client_id, card_id, amount, txn_dt_time, merchant_id, merchant_state, use_chip, errors, has_error |
-| `cards_clean` (Cards) | — | card_id, client_id, card_brand, card_type, credit_limit, num_cards_issued, is_compromised |
-| `users_clean` (Users) | — | client_id, current_age, yearly_income, credit_score, latitude, longitude |
+| `cards_clean` (Cards) | 6146 | card_id, client_id, card_brand, card_type, credit_limit, num_cards_issued, is_compromised |
+| `users_clean` (Users) | 2000 | client_id, current_age, yearly_income, credit_score, latitude, longitude |
 
 ---
 
